@@ -6,30 +6,6 @@ I build software that cuts down manual work. My focus is on AI applications, cle
 
 [LinkedIn](https://www.linkedin.com/in/aryan-singh-8ba823298) · [Email](mailto:Aryanladdusingh@gmail.com)
 
-## Projects
-
-### Protein Pre-Cancer Prediction Using CNN
-`Python` `PyTorch` `Streamlit`
-
-Predicts whether a protein is linked to cancer, using only its AlphaFold 3D structure.
-
-- Turned 3D `.pdb` structure files into 299×299 RGB images by encoding distance, confidence and depth maps.
-- Trained an ensemble of DenseNet201, EfficientNet-B4 and SE-ResNet50 with focal loss, weighted sampling and cosine annealing.
-- Reached **0.97 ROC-AUC** and over **85% recall** on the cancer class (80/20 train-test split).
-- Added Grad-CAM heatmaps to show what the model looks at, and a Streamlit app where users upload a `.pdb` file and get a prediction.
-
-[View code](https://github.com/Aryan140314?tab=repositories)
-
-### Social Media Analytics Extension
-`JavaScript` `Chrome Extension` `DOM Scraping`
-
-A Chrome extension that tracks engagement on Instagram and Facebook in real time, built for creators and social media managers.
-
-- Captures 12+ engagement metrics across 3 platform integrations.
-- Built a 4-stage pipeline: interceptor, extractor, analytics and UI. It collects likes, comments, captions and post details.
-- Calculates engagement rates automatically and shows them in a live sidebar with CSV and JSON export.
-
-[View code](https://github.com/Aryan140314?tab=repositories)
 
 ## Skills
 
