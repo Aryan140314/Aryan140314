@@ -27,3 +27,23 @@ I build software that cuts down manual work. My focus is on AI applications, cle
 - [Microsoft Azure Data Scientist Associate Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/H05XVFCLFJLT) (Coursera)
 - [NoSQL, Big Data, and Spark Foundations](https://www.coursera.org/account/accomplishments/specialization/D4XRW7ZQ8TV9) (IBM, Coursera)
 - [Machine Learning with Python](https://www.coursera.org/account/accomplishments/verify/PYGOSTG1VLDZ) (IBM, Coursera)
+
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Aryan140314&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&bg_color=0D1117">
+    <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=Aryan140314&show_icons=true&theme=default&hide_border=true&include_all_commits=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan140314&layout=compact&theme=dark&hide_border=true&bg_color=0D1117">
+    <img alt="Top languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan140314&layout=compact&theme=default&hide_border=true">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Aryan140314&theme=dark&hide_border=true&background=0D1117">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Aryan140314&theme=default&hide_border=true">
+  </picture>
+</p>
